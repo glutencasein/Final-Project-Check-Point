@@ -1,4 +1,4 @@
-# Final Project: Data Profiling, Quality Assessment, and Preprocessing Pipeline
+# Final Project — Data Wrangling | ITS (Spotify Genre Data)
 
 **Course:** Teknik Sampling dan Data Wrangling  
 **Department:** Department of Statistics, Institut Teknologi Sepuluh Nopember (ITS)  
