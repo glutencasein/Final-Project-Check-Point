@@ -1,4 +1,4 @@
-# Final Project: Data Profiling, Quality Assessment, and Preprocessing Pipeline (Week 14 Checkpoint)
+# Final Project: Data Profiling, Quality Assessment, and Preprocessing Pipeline
 
 **Course:** Teknik Sampling dan Data Wrangling  
 **Department:** Department of Statistics, Institut Teknologi Sepuluh Nopember (ITS)  
